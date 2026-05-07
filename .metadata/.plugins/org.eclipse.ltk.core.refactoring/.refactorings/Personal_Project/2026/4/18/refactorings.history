@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;ExtentManager.java&apos; to &apos;DataDrivenGrid/src/test/java/com.w2a.utilities&apos;&#x0D;&#x0A;- Original project: &apos;Personal_Project&apos;&#x0D;&#x0A;- Destination element: &apos;DataDrivenGrid/src/test/java/com.w2a.utilities&apos;&#x0D;&#x0A;- Original element: &apos;com.w2a.utilities.ExtentManager.java&apos;" description="Copy compilation unit" destination="=DataDrivenGrid/src\/test\/java=/optional=/true=/=/maven.pomderived=/true=/=/test=/true=/&lt;com.w2a.utilities" element1="/src\/test\/java=/test=/true=/=/optional=/true=/=/maven.pomderived=/true=/&lt;com.w2a.utilities{ExtentManager.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1777359514271" units="1" version="1.0"/>
+</session>

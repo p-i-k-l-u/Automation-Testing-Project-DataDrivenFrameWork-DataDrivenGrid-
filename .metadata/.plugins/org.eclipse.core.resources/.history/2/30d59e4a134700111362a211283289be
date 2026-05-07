@@ -1,0 +1,46 @@
+package com.w2a.bankmanager.testcases;
+
+import java.util.Hashtable;
+
+import org.testng.annotations.Test;
+
+import com.aventstack.extentreports.ExtentTest;
+import com.w2a.utilities.Constants;
+import com.w2a.utilities.DataProviders;
+import com.w2a.utilities.ExcelReader;
+import com.w2a.utilities.TestUtil;
+
+import comw2a.datadriven.base.TestBase;
+
+public class OpenAccountTest extends TestBase {
+
+	@Test(dataProviderClass = DataProviders.class, dataProvider = "AddCustomerDP")
+	public void openAccountTest(Hashtable<String, String> data) {
+
+		ExtentTest t = rep.createTest("OpenAccount Test - " + data.get("browser"));
+		setTest(t);
+
+		System.out.println("🔥 Test Started");
+
+		getTest().info("Starting Test");
+
+		ExcelReader excel = new ExcelReader(Constants.SUITE1_XL_PATH);
+		TestUtil.checkExecution("AddCustomer", "OpenAccountTest");
+
+		openBrowser(data.get("browser"));
+		getTest().info("Browser Opened");
+
+		navigate("testsiteurl");
+		getTest().info("Navigated to URL");
+		
+		click("bmlBtn");
+		click("openaccount");
+		select("customer",data.get("customer"));
+		select("currency",data.get("currency"));
+		click("processBtn");
+
+
+		getTest().pass("Open Account Test Passed Successfully");
+
+	}
+}

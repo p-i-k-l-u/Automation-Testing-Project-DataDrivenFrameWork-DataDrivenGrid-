@@ -1,0 +1,27 @@
+# Root logger (Application)
+log4j.rootLogger=DEBUG, stdout, file
+
+# ================= CONSOLE =================
+log4j.appender.stdout=org.apache.log4j.ConsoleAppender
+log4j.appender.stdout.layout=org.apache.log4j.PatternLayout
+log4j.appender.stdout.layout.ConversionPattern=%d{yyyy-MM-dd HH:mm:ss} %-5p %c:%L - %m%n
+
+# ================= APPLICATION LOG =================
+log4j.appender.file=org.apache.log4j.RollingFileAppender
+log4j.appender.file.File=logs/Application.log
+log4j.appender.file.MaxFileSize=5MB
+log4j.appender.file.MaxBackupIndex=5
+log4j.appender.file.layout=org.apache.log4j.PatternLayout
+log4j.appender.file.layout.ConversionPattern=%d{yyyy-MM-dd HH:mm:ss} %-5p %c:%L - %m%n
+
+# ================= SELENIUM LOG =================
+log4j.appender.selenium=org.apache.log4j.RollingFileAppender
+log4j.appender.selenium.File=logs/Selenium.log
+log4j.appender.selenium.MaxFileSize=5MB
+log4j.appender.selenium.MaxBackupIndex=5
+log4j.appender.selenium.layout=org.apache.log4j.PatternLayout
+log4j.appender.selenium.layout.ConversionPattern=%d{yyyy-MM-dd HH:mm:ss} %-5p %c:%L - %m%n
+
+# \uD83D\uDD25 Custom logger for Selenium actions
+log4j.logger.seleniumLogger=DEBUG, selenium
+log4j.additivity.seleniumLogger=false
