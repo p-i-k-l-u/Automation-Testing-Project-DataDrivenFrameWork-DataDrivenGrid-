@@ -140,5 +140,6 @@ public class LoginPage extends BasePage {
                                 errorMessage);
 
                 return isDisplayed(errorMessage);
+
         }
 }
