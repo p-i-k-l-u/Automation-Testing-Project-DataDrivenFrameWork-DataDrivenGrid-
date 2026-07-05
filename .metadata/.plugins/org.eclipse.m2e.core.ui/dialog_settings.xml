@@ -2,6 +2,9 @@
 <section name="Workbench">
 	<section name="MavenProjectWizardLocationPage">
 		<list key="location">
+			<item value="C:\Users\piklu\eclipse-workspace\PageObjectModelBasics\src\test\resources\com\w2a\runners\testng.xml"/>
+			<item value="C:\Users\piklu\eclipse-workspace\DataDrivenGrid\pom.xml"/>
+			<item value="C:\Users\piklu\eclipse-workspace"/>
 			<item value="C:\Users\piklu\eclipse-workspace\XmlAndJsonTest"/>
 		</list>
 		<list key="projectNameTemplate">
@@ -46,13 +49,14 @@
 	<section name="MavenProjectWizardArtifactPage">
 		<list key="groupId">
 			<item value="com.w2a"/>
+			<item value="AI"/>
 		</list>
 		<list key="name">
 		</list>
 		<list key="artifactId">
-			<item value="DataDrivenGrid"/>
-			<item value="TestDataProject"/>
-			<item value="XmlAndJsonTest"/>
+			<item value="PageObjectWithFactories"/>
+			<item value="Automation-Framework"/>
+			<item value="PageObjectModelWithPageFactries"/>
 		</list>
 		<list key="projectNameTemplate">
 			<item value="[artifactId]"/>
